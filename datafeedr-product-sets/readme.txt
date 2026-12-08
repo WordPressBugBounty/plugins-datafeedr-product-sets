@@ -6,8 +6,8 @@ License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Requires PHP: 7.4
 Requires at least: 3.8
-Tested up to: 7.1
-Stable tag: 1.3.26
+Tested up to: 7.2
+Stable tag: 1.3.27
 
 Build sets of products to import into your website.
 
@@ -81,6 +81,9 @@ Our support area can be found here: [https://datafeedrapi.helpscoutdocs.com/](ht
 6. Configuration: Advanced Update Settings
 
 == Changelog ==
+
+= 1.3.27 - 2026/12/07 =
+* Updated "tested up to" value
 
 = 1.3.26 - 2026/10/05 =
 * Security: Product image, affiliate, impression and store URLs in Product Set search results and product details are now escaped. URLs with unsafe protocols (ie. `javascript:`) are removed.
